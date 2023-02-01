@@ -2,4 +2,4 @@ Welcome to the Traject wiki!
 
 Here is a technical documentation for the use of Traject:
 
-[trajectdoc.pdf](https://github.com/UMR-CNRM/Traject/files/10556373/trajectdoc.pdf)
+[trajectdoc.pdf](https://github.com/UMR-CNRM/Traject/files/10558941/trajectdoc.pdf)
